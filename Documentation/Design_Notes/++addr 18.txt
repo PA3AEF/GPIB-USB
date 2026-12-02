@@ -1,0 +1,4 @@
+++addr 18
+++auto 1
+++read eoi
+++ver
