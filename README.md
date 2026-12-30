@@ -1,3 +1,7 @@
+# PA3AEF mods
+
+Production files for PCBs and my own flavor of a python script to grab the screen af my analyser.
+
 # AR488 Arduino GPIB Interface
 
 
